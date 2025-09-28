@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E.C.O.R - Reciclagem de Óleo</title>
+  <link rel="stylesheet" href="trabalho.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+  <!-- Banner com menu dentro -->
+  <header class="banner" id="Inicio">
+    <nav class="menu">
+      <a href="#Inicio">Início</a>
+      <a href="#Sobre">Sobre</a>
+      <a href="#Macaiba">Macaíba</a>
+      <a href="#Simulacao">Simulação</a>
+      <a href="#Comercio">Comércio</a>
+      <a href="#Login">Login</a>
+      <a href="#Contato">Contato</a>
+      <a href="#Outros">Outros</a>
+            <a href="#Quiz">Quiz</a>
+    </nav>
+    <div class="banner-texto">
+      <h2>E.C.O.R</h2>
+      <p>Economia Circular e Reciclagem de Óleo</p>
+    </div>
+  </header>
+
+
+  <!-- Seções -->
+  <main>
+    <section id="Sobre">
+    
+      <h3><i class="fa-solid fa-leaf"></i> Nossa Proposta</h3>
+     <p>
+         O E.C.O.R – Economia Circular e Reciclagem de Óleo é um projeto desenvolvido por alunos do 3º ano da rede Firjan SESI SENAI de Macaé,
+        que busca soluções para o descarte correto do óleo de cozinha usado. O objetivo é conscientizar a população e transformar o óleo usado em produtos úteis, como sabão e biodiesel,
+        promovendo a sustentabilidade e um ciclo econômico que beneficia toda a comunidade.
+     </p>
+
+   
+    </section>
+
+    <section id="Macaiba">
+      <h3><i class="fa-solid fa-city"></i> Macaíba e o Projeto</h3>
+      <p>
+        O projeto E.C.O.R atua diretamente na cidade de Macaíba, envolvendo a prefeitura, indústrias químicas, pontos de coleta e comércios locais.
+        Esse trabalho cria um ciclo econômico do óleo: o óleo usado, coletado da população,
+        retorna transformado em novos produtos, como óleo reutilizável e sabão, contribuindo para o desenvolvimento sustentável da cidade e a preservação ambiental.
+      </p>
+    </section>
+
+    <section id="Simulacao">
+      <h3><i class="fa-solid fa-calculator"></i> Simulação</h3>
+      <p>
+        Na seção de simulação, os usuários podem calcular o impacto do descarte correto de óleo.
+        Basta informar a quantidade de óleo gerada e ver quantos moradores de Macaíba beneficiariam cada litro coletado.
+        Essa ferramenta permite visualizar de forma prática como pequenas ações individuais contribuem para a comunidade e para o meio ambiente.
+      </p>
+
+    <form id="formSimulacao" onsubmit="event.preventDefault(); simularImpacto();">
+
+    
+     <label for="litros">Quantidade de óleo (em litros):</label>
+     <input type="number" id="litros" min="0" step="0.1" required>
+     <button type="submit">Calcular</button>
+     
+    </form>
+
+
+  <p id="resultado" style="margin-top: 15px; font-weight: bold;"></p>
+
+
+    </section>
+
+
+    <section id="Comercio">
+   <h3><i class="fa-solid fa-store"></i> Comércio</h3>
+      <p>Comércios e empresas parceiros desempenham um papel importante no projeto, servindo como pontos de coleta de óleo usado e participando da cadeia de reaproveitamento. Essa colaboração fortalece o ciclo econômico sustentável, garantindo que o óleo coletado seja transformado em produtos úteis, beneficiando tanto a população quanto os negócios locais.
+</p>
+    </section>
+
+
+    <section id="Login">
+     <h3><i class="fa-solid fa-right-to-bracket"></i> Login</h3>
+      <p>
+        Faça o  login para se tornar um usuário cadastrado, assim, poderá ter acesso a conteúdos exclusivos do portal,
+        acompanhe notícias, interaja com simulações e participe das ações do projeto. É necessário informar email e senha para entrar de forma segura.
+     </p>
+      <form>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" required>
+        <button type="submit">Entrar</button>
+      </form>
+    </section>
+
+
+    <section id="Contato">
+      <h3><i class="fa-solid fa-envelope"></i> Contato</h3>
+      <p>Entre em contato com a nossa equipe por meio de <h3>grupoe.c.o.r@gmail.com</h3>Deixe seu nome completo e a sua mensagem</p>
+      <form>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" required>
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" rows="5" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section id="Outros">
+  <section id="cards-lado-a-lado">
+   <h3><i class="fa-solid fa-compass"></i> Outros assuntos</h3>
+
+    <!-- Container de todos os cards -->
+    <div class="card-grid">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <h4>Setor Administrativo 1</h4>
+        <p>Imboassica, Parque de Tubos, Vale dos Cristais, Lagoa, Jardim Guanabara, 
+            Fazenda Mutun, Vale das Palmeiras, Vale Encantado, Granja dos Cavaleiros, 
+            Bairro da Glória, Cavaleiros, Mirante da lagoa, São Marcos, Novo Cavaleiros, 
+            Cancela Preta, Duque de Caxias, Jardim Vitória, Praia do Pecado, Morada das Garças, 
+            Vivendas da Lagoa;
+        </p>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card"> 
+        <h4>Setor Administrativo 2</h4>
+        <p>Imboassica, Parque de Tubos, Vale dos Cristais, Lagoa, Jardim Guanabara, Fazenda Mutun, 
+            Vale das Palmeiras, Vale Encantado, Granja dos Cavaleiros, Bairro da Glória, Cavaleiros, 
+            Mirante da lagoa, São Marcos, Novo Cavaleiros, Cancela Preta, Duque de Caxias, 
+            Jardim Vitória, Praia do Pecado, Morada das Garças, Vivendas da Lagoa;</p>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <h4>Setor Administrativo 3</h4>
+        <p>Aroeira, Morro de São Jorge, Morro de Santanna, Boa Vista, Santa Mônica, Botafogo, 
+            Novo Botafogo, Virgem Santa, Córrego da Pedra, Condomínio Linha Azul, Nova Cidade, 
+            Condomínio Laranjeiras, Jardim Santo Antônio, Nova Macaé, Malvinas, Ilha Leocádia, R
+            io Novo, Horto, Village do Horto, Village da Serra;</p>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <h4>Setor Administrativo 4</h4>
+        <p>Centro, Cajueiros, Alto dos Cajueiros, Morro do Carvão, Imbetiba, 
+            Parque Valentina Miranda;</p>
+      </div>
+
+
+    </div>
+  </section>
+</section>
+
+
+  <section id="cards-lado-a-lado">
+    <h3>Outros assuntos</h3>
+
+
+     <div class="three-cards">
+
+      <!-- Card 5 -->
+      <div class="card">
+        <h4>Setor Administrativo 5</h4>
+        <p>Barra de Macaé, Brasília, Village Park, Águas Maravilhosas, Piracema, Ajuda de Baixo, 
+           Nossa Senhora da Ajuda, Planalto da Ajuda, Verdes Mares, Jardim Esperança, Bosque Azul, 
+           Nova Esperança, Nova Holanda, Fronteira, Ajuda de Cima, Itaparica, Jardim Franco, Atlântico Norte, 
+           Imburo, Aterrado do Imburo, Parque União, Franco Garden, Franco Plaza, Jardim Carioca;
+        </p>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card"> 
+        <h4>Setor Administrativo 6</h4>
+        <p>Parque Aeroporto, Jardim Aeroporto, Novo Eldorado, Barra Sul, Barra Green, CEHAB, São José do Barreto, 
+           Barreto, Lagomar, Balneário Lagomar, Cabiúnas, Ingazeira, Trevo dos 40, Parque Atlântico, Vila Badejo, 
+           Namorado, Dourado, Marlin, Barramares, Engenho da Praia;</p>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="card">
+        <h4>Setor Administrativo 7</h4>
+        <p>Região Serrana - Sana, Barra do Sana, Glicério, Óleo, Trapiche, Serra da Cruz, Córrego do Ouro, Madressilva, 
+           Quintas da Serra, Frade, Cachoeiros de Macaé, Areia Branca, Bicuda Grande e Pequena, Serro Frio</p>
+      </div>
+
+    </div>
+
+</section>
+
+<!-- Seção do Quiz -->
+<section id="Quiz">
+  <h3><i class="fa-solid fa-circle-question"></i> Quiz</h3>
+  <h4>Vamos participar de um quiz? Participe dessa dinâmica e descubra o quanto sobre sustentabilidade e reciclagem você sabe. Serão 10 perguntas com 3 alternaticas cada, no fina você descubrira qunatas questês acertou. </h4>
+  <div id="quiz-container">
+    <div id="pergunta"></div>
+    <div id="opcoes"></div>
+    <button id="proximoBtn">Próxima</button>
+    <div id="resultadoQuiz"></div>
+  </div>
+
+  <div id="resultadoBalanceado" style="margin-top: 10px; font-weight: bold;"></div>
+</section>
+  </main>
+
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 - E.C.O.R | Projeto educativo de reciclagem de óleo</p>
+  </footer>
+
+
+<script src="trabalho.js"></script>
+
+</body>
+</html>
+
+
+
+
